@@ -54,7 +54,7 @@ func scanDir(root string) ([]layout.Img, error) {
 			return err
 		}
 
-		name, err := filepath.Rel(cwd, path.Join(root, d.Name()))
+		name, err := filepath.Rel(cwd, fpath)
 		if err != nil {
 			return err
 		}

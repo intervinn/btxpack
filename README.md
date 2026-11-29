@@ -14,7 +14,7 @@ go install github.com/intervinn/btxpack/cmd/btxpack@latest
 ## Usage
 Consumes folder of images, emits combined image and the metadata file
 ```bash
-btxpack -src=/assets -out=atlas.png -meta=atlas.json
+btxpack -src=/assets -o=atlas.png -gen=atlas.json
 ```
 
 ## Algorithms
